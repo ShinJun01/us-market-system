@@ -1,4 +1,5 @@
 [1/5] 데이터 수집 중...
+[ingest] 구성종목 503/503 수신 (100.0%)
 [2/5] 데이터 검증 (V1~V7)
 PASS (경고 4건)
   [V4] ^TNX: 급변 4건 (최대 +49.9% @ 2020-03-10) — 분할/조정 오류 의심
@@ -6,9 +7,28 @@ PASS (경고 4건)
   [V5] SPY: 2차 소스 미설정 (Phase 3 전 필수)
   [V5] ^VIX: 2차 소스 미설정 (Phase 3 전 필수)
 [3/5] 레짐 계산
-    REGIME=BULL total=81.1 (A12.0 B25.0 C19.1 D25.0)
+    REGIME=CAUTION total=57.8 (A5.0 B25.0 C2.8 D25.0)
 [4/5] 섹터 랭킹
 [5/5] 브리핑 생성 + Numeric Guard
-    PASS — 수치 40건 전부 검증됨 (면제 17건)
+    PASS — 수치 38건 전부 검증됨 (면제 17건)
 
-완료: C:\Users\dmlwn\Downloads\us-market-v2-restore\us-market-v2\reports/brief_20261112.md
+완료: C:\Users\dmlwn\Downloads\us-market-v2-restore\us-market-v2\reports/brief_20261127.md
+$GPN: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$ACGL: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$TRGP: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$WDC: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$IFF: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$TSN: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$WTW: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$FSLR: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$IR: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$MCD: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$ESS: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$NRG: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$ADI: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$ATO: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$SWKS: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+$TJX: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
+
+16 Failed downloads:
+['GPN', 'TRGP', 'WDC', 'IFF', 'TSN', 'ACGL', 'WTW', 'FSLR', 'MCD', 'NRG', 'IR', 'ESS', 'ADI', 'SWKS', 'TJX', 'ATO']: possibly delisted; no price data found  (1d 2015-01-01 -> 2026-11-28)
